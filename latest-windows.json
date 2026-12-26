@@ -1,0 +1,14 @@
+{
+  "version": "1.0.49",
+  "file": "eDEP-workbench-windows-1.0.49.exe",
+  "bytes": 247118347,
+  "sha256": "89706d489003f8e8b378ade887e7f2d7cdb809555c8f7d1ab117339e9fa76371",
+  "parts": [
+    "eDEP-workbench-windows-1.0.49.exe.part001",
+    "eDEP-workbench-windows-1.0.49.exe.part002",
+    "eDEP-workbench-windows-1.0.49.exe.part003"
+  ],
+  "branch": "deliverables/20261226",
+  "notes": "Windows 1.0.49 公开更新仓、多模型对话与卡顿修复",
+  "publishedAt": "2026-12-26T13:50:24.176Z"
+}
