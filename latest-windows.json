@@ -1,0 +1,14 @@
+{
+  "version": "1.0.50",
+  "file": "eDEP-workbench-windows-1.0.50.exe",
+  "bytes": 247118385,
+  "sha256": "0989d23e682bad96689bd47b2a68fa39497358fd44abefd11b7df54ed0c956af",
+  "parts": [
+    "eDEP-workbench-windows-1.0.50.exe.part001",
+    "eDEP-workbench-windows-1.0.50.exe.part002",
+    "eDEP-workbench-windows-1.0.50.exe.part003"
+  ],
+  "branch": "deliverables/20261226",
+  "notes": "Windows 1.0.50 电脑资料下载、远程模型选择与 PC 稳定性改进",
+  "publishedAt": "2026-12-26T14:12:00.520Z"
+}
