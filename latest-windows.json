@@ -1,0 +1,14 @@
+{
+  "version": "1.0.52",
+  "file": "eDEP-workbench-windows-1.0.52.exe",
+  "bytes": 247118864,
+  "sha256": "1da597a0304c97691555e25c6c9fd55178289cccda684f8310fe97e2e3bcc243",
+  "parts": [
+    "eDEP-workbench-windows-1.0.52.exe.part001",
+    "eDEP-workbench-windows-1.0.52.exe.part002",
+    "eDEP-workbench-windows-1.0.52.exe.part003"
+  ],
+  "branch": "deliverables/20261226",
+  "notes": "Windows 1.0.52 更新下载走系统代理与浏览器下载地址",
+  "publishedAt": "2026-12-26T15:43:37.517Z"
+}
