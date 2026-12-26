@@ -1,0 +1,14 @@
+{
+  "version": "1.0.51",
+  "file": "eDEP-workbench-windows-1.0.51.exe",
+  "bytes": 247118449,
+  "sha256": "a837424c780c1c85abb569a765961e3bd78daca68ffce3784c216125d91cb06b",
+  "parts": [
+    "eDEP-workbench-windows-1.0.51.exe.part001",
+    "eDEP-workbench-windows-1.0.51.exe.part002",
+    "eDEP-workbench-windows-1.0.51.exe.part003"
+  ],
+  "branch": "deliverables/20261226",
+  "notes": "Windows 1.0.51 修复本机模型新增覆盖旧配置",
+  "publishedAt": "2026-12-26T15:04:21.738Z"
+}
