@@ -1,0 +1,14 @@
+{
+  "version": "1.0.57",
+  "file": "eDEP-workbench-windows-1.0.57.exe",
+  "bytes": 247122915,
+  "sha256": "8046f99d7acddfc0fb72da9ff75772a8994b85c5094c0186328cc04dc6b6cfb5",
+  "parts": [
+    "eDEP-workbench-windows-1.0.57.exe.part001",
+    "eDEP-workbench-windows-1.0.57.exe.part002",
+    "eDEP-workbench-windows-1.0.57.exe.part003"
+  ],
+  "branch": "deliverables/20261227",
+  "notes": "Windows 1.0.57 修复升级过程黑屏，升级期间保持可用",
+  "publishedAt": "2026-12-27T02:12:34.096Z"
+}
