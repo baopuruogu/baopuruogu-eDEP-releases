@@ -1,0 +1,14 @@
+{
+  "version": "1.0.61",
+  "file": "eDEP-workbench-windows-1.0.61.exe",
+  "bytes": 247125710,
+  "sha256": "c3e73be8f0f9f339b5d7ff10ec76f529693fcbbc6dd675f8078cb8390b7aa557",
+  "parts": [
+    "eDEP-workbench-windows-1.0.61.exe.part001",
+    "eDEP-workbench-windows-1.0.61.exe.part002",
+    "eDEP-workbench-windows-1.0.61.exe.part003"
+  ],
+  "branch": "deliverables/20261227",
+  "notes": "Windows 1.0.61 设备状态两端同步、其他菜单与更新/审计独立页",
+  "publishedAt": "2026-12-27T12:16:53.930Z"
+}
