@@ -1,0 +1,14 @@
+{
+  "version": "1.0.63",
+  "file": "eDEP-workbench-windows-1.0.63.exe",
+  "bytes": 247127169,
+  "sha256": "1ac4826ffb4400c3ec51874822074bbb37529a78c704f0cb395f8f5f86c5a37e",
+  "parts": [
+    "eDEP-workbench-windows-1.0.63.exe.part001",
+    "eDEP-workbench-windows-1.0.63.exe.part002",
+    "eDEP-workbench-windows-1.0.63.exe.part003"
+  ],
+  "branch": "deliverables/20261227",
+  "notes": "心跳严格校验 JSON/设备 ID；非 JSON 的 200 响应自动回退直连；连接状态按真实心跳判定，失败自动重连与 30 秒看门狗；修复原文本机同意被心跳重绘取消",
+  "publishedAt": "2026-12-27T15:26:48.858Z"
+}
