@@ -1,0 +1,14 @@
+{
+  "version": "1.0.62",
+  "file": "eDEP-workbench-windows-1.0.62.exe",
+  "bytes": 247126197,
+  "sha256": "0e9dff64bb07853bdaedfdaa0b30be3e842c08395adb2b57fc699528bc6a61a5",
+  "parts": [
+    "eDEP-workbench-windows-1.0.62.exe.part001",
+    "eDEP-workbench-windows-1.0.62.exe.part002",
+    "eDEP-workbench-windows-1.0.62.exe.part003"
+  ],
+  "branch": "deliverables/20261227",
+  "notes": "Windows 1.0.62 更新/审计独立窗口、移除网安导航卡片、修复设备勾选回退",
+  "publishedAt": "2026-12-27T13:13:50.206Z"
+}
