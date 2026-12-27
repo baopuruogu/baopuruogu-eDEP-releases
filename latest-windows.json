@@ -1,0 +1,14 @@
+{
+  "version": "1.0.54",
+  "file": "eDEP-workbench-windows-1.0.54.exe",
+  "bytes": 247120670,
+  "sha256": "7dec81559047f91851186da2f9a75400e59961920211ddf8111887a231315029",
+  "parts": [
+    "eDEP-workbench-windows-1.0.54.exe.part001",
+    "eDEP-workbench-windows-1.0.54.exe.part002",
+    "eDEP-workbench-windows-1.0.54.exe.part003"
+  ],
+  "branch": "deliverables/20261227",
+  "notes": "Windows 1.0.54 升级可靠性、helper确认与失败恢复",
+  "publishedAt": "2026-12-27T00:52:57.842Z"
+}
