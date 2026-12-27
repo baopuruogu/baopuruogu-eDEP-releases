@@ -1,0 +1,14 @@
+{
+  "version": "1.0.66",
+  "file": "eDEP-workbench-windows-1.0.66.exe",
+  "bytes": 247131331,
+  "sha256": "556ab1ac647759f9e9f93a348035b63c379a5e9352d2235c44f82936274e836f",
+  "parts": [
+    "eDEP-workbench-windows-1.0.66.exe.part001",
+    "eDEP-workbench-windows-1.0.66.exe.part002",
+    "eDEP-workbench-windows-1.0.66.exe.part003"
+  ],
+  "branch": "deliverables/20261228",
+  "notes": "本地对话映射与标签；旧工作台无映射接口时安全回退，不阻断同步；工作台2.10.21起工作台继续固定走电脑本机模型",
+  "publishedAt": "2026-12-27T16:05:26.078Z"
+}
