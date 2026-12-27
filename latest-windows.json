@@ -1,0 +1,14 @@
+{
+  "version": "1.0.65",
+  "file": "eDEP-workbench-windows-1.0.65.exe",
+  "bytes": 247131264,
+  "sha256": "8d3fa0729e0205e8fbca8c5ef4ae7cf74a15fe50a2802ab428a36898e0079009",
+  "parts": [
+    "eDEP-workbench-windows-1.0.65.exe.part001",
+    "eDEP-workbench-windows-1.0.65.exe.part002",
+    "eDEP-workbench-windows-1.0.65.exe.part003"
+  ],
+  "branch": "deliverables/20261227",
+  "notes": "本地对话同步映射为PC会话，工作台来源/消息标签；工作台继续固定走电脑本机模型，旧会话自动升级、无电脑不退回云端",
+  "publishedAt": "2026-12-27T15:58:37.825Z"
+}
