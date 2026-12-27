@@ -1,0 +1,14 @@
+{
+  "version": "1.0.64",
+  "file": "eDEP-workbench-windows-1.0.64.exe",
+  "bytes": 247131188,
+  "sha256": "c198057b1369fc60a23b878641f38d986a74e0670c02fb4aaf8c417785bc64d2",
+  "parts": [
+    "eDEP-workbench-windows-1.0.64.exe.part001",
+    "eDEP-workbench-windows-1.0.64.exe.part002",
+    "eDEP-workbench-windows-1.0.64.exe.part003"
+  ],
+  "branch": "deliverables/20261227",
+  "notes": "本机模型产品知识规则库：eDEP 平台、网安工作区五个页面、远程/脱敏/接管安全边界与常见问题标准回答；安全与完全接管两种模式分别注入",
+  "publishedAt": "2026-12-27T15:41:33.975Z"
+}
