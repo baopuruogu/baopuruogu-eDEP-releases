@@ -1,0 +1,14 @@
+{
+  "version": "1.0.58",
+  "file": "eDEP-workbench-windows-1.0.58.exe",
+  "bytes": 247123638,
+  "sha256": "b736b2bb3242c30ddb5eabd2d304ed448147be422bd3f88ebad2410543c4bc1c",
+  "parts": [
+    "eDEP-workbench-windows-1.0.58.exe.part001",
+    "eDEP-workbench-windows-1.0.58.exe.part002",
+    "eDEP-workbench-windows-1.0.58.exe.part003"
+  ],
+  "branch": "deliverables/20261227",
+  "notes": "Windows 1.0.58 升级检查30秒超时、下载空闲超时自动重试、失败暂停缩短",
+  "publishedAt": "2026-12-27T03:48:44.122Z"
+}
