@@ -1,0 +1,14 @@
+{
+  "version": "1.0.55",
+  "file": "eDEP-workbench-windows-1.0.55.exe",
+  "bytes": 247122271,
+  "sha256": "6a9ccc7258b8d640e1165ed87b94d7baa70b1ea6f6c6a3dfefab17ec8f393455",
+  "parts": [
+    "eDEP-workbench-windows-1.0.55.exe.part001",
+    "eDEP-workbench-windows-1.0.55.exe.part002",
+    "eDEP-workbench-windows-1.0.55.exe.part003"
+  ],
+  "branch": "deliverables/20261227",
+  "notes": "Windows 1.0.55 网安工作区宽屏/会话管理/盾牌/版本号；工作台2.10.13开始对话关闭卡片",
+  "publishedAt": "2026-12-27T01:17:53.726Z"
+}
