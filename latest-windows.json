@@ -1,0 +1,14 @@
+{
+  "version": "1.0.60",
+  "file": "eDEP-workbench-windows-1.0.60.exe",
+  "bytes": 247124708,
+  "sha256": "e4e09ed12514dfdf7f5a1c2d0c28e198afd6e64a962586208aedc55e2ef13541",
+  "parts": [
+    "eDEP-workbench-windows-1.0.60.exe.part001",
+    "eDEP-workbench-windows-1.0.60.exe.part002",
+    "eDEP-workbench-windows-1.0.60.exe.part003"
+  ],
+  "branch": "deliverables/20261227",
+  "notes": "Windows 1.0.60 移除菜单栏版本项，版本保留在网安工作区左上角/更新页/关于",
+  "publishedAt": "2026-12-27T05:40:06.697Z"
+}
