@@ -1,0 +1,14 @@
+{
+  "version": "1.0.56",
+  "file": "eDEP-workbench-windows-1.0.56.exe",
+  "bytes": 247122734,
+  "sha256": "a29ed6ae3fe82a267b70cc971b44d95e91992137804cc5343210def55529b658",
+  "parts": [
+    "eDEP-workbench-windows-1.0.56.exe.part001",
+    "eDEP-workbench-windows-1.0.56.exe.part002",
+    "eDEP-workbench-windows-1.0.56.exe.part003"
+  ],
+  "branch": "deliverables/20261227",
+  "notes": "Windows 1.0.56 本机资料递归索引，支持成果物式搜索/查看/下载",
+  "publishedAt": "2026-12-27T01:42:50.307Z"
+}
