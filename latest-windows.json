@@ -1,0 +1,14 @@
+{
+  "version": "1.0.53",
+  "file": "eDEP-workbench-windows-1.0.53.exe",
+  "bytes": 247119150,
+  "sha256": "5eab751dddb1282f68f2fbdd588d7020a165bc3ece5117597939342661bbc385",
+  "parts": [
+    "eDEP-workbench-windows-1.0.53.exe.part001",
+    "eDEP-workbench-windows-1.0.53.exe.part002",
+    "eDEP-workbench-windows-1.0.53.exe.part003"
+  ],
+  "branch": "deliverables/20261227",
+  "notes": "Windows 1.0.53 PC心跳自动重连与系统代理",
+  "publishedAt": "2026-12-27T00:07:17.959Z"
+}
