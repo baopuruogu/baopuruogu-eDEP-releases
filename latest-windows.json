@@ -1,0 +1,14 @@
+{
+  "version": "1.0.59",
+  "file": "eDEP-workbench-windows-1.0.59.exe",
+  "bytes": 247124823,
+  "sha256": "6cb9ecc9e7ec0bba21716a95a36f4d0992d06e7e1bc2216564539c8b030feb79",
+  "parts": [
+    "eDEP-workbench-windows-1.0.59.exe.part001",
+    "eDEP-workbench-windows-1.0.59.exe.part002",
+    "eDEP-workbench-windows-1.0.59.exe.part003"
+  ],
+  "branch": "deliverables/20261227",
+  "notes": "Windows 1.0.59 完全接管：内置 DSH 全盘/终端/安装能力，两端开关与审计",
+  "publishedAt": "2026-12-27T04:18:37.422Z"
+}
