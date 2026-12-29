@@ -1,0 +1,14 @@
+{
+  "version": "1.0.67",
+  "file": "eDEP-workbench-windows-1.0.67.exe",
+  "bytes": 247131650,
+  "sha256": "58b010d86323d4f9a187be44a6fe91c12d2c5c0851583c17f655e85931e1451e",
+  "parts": [
+    "eDEP-workbench-windows-1.0.67.exe.part001",
+    "eDEP-workbench-windows-1.0.67.exe.part002",
+    "eDEP-workbench-windows-1.0.67.exe.part003"
+  ],
+  "branch": "deliverables/20261229",
+  "notes": "修复 Electron 客户端消息复制失败：放行 clipboard-sanitized-write，并增加 execCommand 复制回退；工作台2.10.26同步",
+  "publishedAt": "2026-12-29T13:57:13.164Z"
+}
