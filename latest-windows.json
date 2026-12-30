@@ -1,14 +1,14 @@
 {
-  "version": "1.0.68",
-  "file": "eDEP-workbench-windows-1.0.68.exe",
-  "bytes": 247131876,
-  "sha256": "7592170584de14f55e0ce0dc9d87e1633b0cf3bab577ba7f13c8b0e213b44f04",
+  "version": "1.0.69",
+  "file": "eDEP-workbench-windows-1.0.69.exe",
+  "bytes": 247135304,
+  "sha256": "e81c7439980b9bbbd3a2fa1c7f55c0c1ef7909a1b93ac1e7c7b12fbbbccf5815",
   "parts": [
-    "eDEP-workbench-windows-1.0.68.exe.part001",
-    "eDEP-workbench-windows-1.0.68.exe.part002",
-    "eDEP-workbench-windows-1.0.68.exe.part003"
+    "eDEP-workbench-windows-1.0.69.exe.part001",
+    "eDEP-workbench-windows-1.0.69.exe.part002",
+    "eDEP-workbench-windows-1.0.69.exe.part003"
   ],
   "branch": "deliverables/20261230",
-  "notes": "PC 对话长任务时同问合并/异问排队，忙态不再显示成交互失败；接管工具参数 JSON 异常安全重试，工作台2.10.27",
-  "publishedAt": "2026-12-30T06:28:53.395Z"
+  "notes": "客户端DSH默认高思考与DeepSeek协议；完全接管外设、摄像头/串口，工作台文件双向收发；工作台2.10.28",
+  "publishedAt": "2026-12-30T07:36:25.791Z"
 }
