@@ -1,0 +1,14 @@
+{
+  "version": "1.0.72",
+  "file": "eDEP-workbench-windows-1.0.72.exe",
+  "bytes": 247140906,
+  "sha256": "77d15fd0aa5e513663e6f468805d7a54fba8fb1f6d705c15583daf0fe1b98227",
+  "parts": [
+    "eDEP-workbench-windows-1.0.72.exe.part001",
+    "eDEP-workbench-windows-1.0.72.exe.part002",
+    "eDEP-workbench-windows-1.0.72.exe.part003"
+  ],
+  "branch": "deliverables/20261231",
+  "notes": "Windows 客户端作为计算节点：节点画像、持久任务、日志/取消/停止全部、节点级急停",
+  "publishedAt": "2026-12-31T08:40:19.127Z"
+}
