@@ -1,0 +1,14 @@
+{
+  "version": "1.0.73",
+  "file": "eDEP-workbench-windows-1.0.73.exe",
+  "bytes": 247141086,
+  "sha256": "cfb0634118b5b27bee3af6e926c6e53a6ae3e88781d64ea6bf59dc997d6d78c0",
+  "parts": [
+    "eDEP-workbench-windows-1.0.73.exe.part001",
+    "eDEP-workbench-windows-1.0.73.exe.part002",
+    "eDEP-workbench-windows-1.0.73.exe.part003"
+  ],
+  "branch": "deliverables/20261231",
+  "notes": "修复后台任务 PowerShell 输出 UTF-8 与中文日志 BOM；Windows 计算节点",
+  "publishedAt": "2026-12-31T09:00:14.107Z"
+}
