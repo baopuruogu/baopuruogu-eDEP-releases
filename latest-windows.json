@@ -1,0 +1,14 @@
+{
+  "version": "1.0.76",
+  "file": "eDEP-workbench-windows-1.0.76.exe",
+  "bytes": 247368367,
+  "sha256": "1ae92b5f4ccba20068e1dad2b0da093f34604a1eaa59e4962b0a88dacd4fa68a",
+  "parts": [
+    "eDEP-workbench-windows-1.0.76.exe.part001",
+    "eDEP-workbench-windows-1.0.76.exe.part002",
+    "eDEP-workbench-windows-1.0.76.exe.part003"
+  ],
+  "branch": "deliverables/20270101",
+  "notes": "真正的 Windows 计算服务：WinSW 服务化、LocalSystem、开机自启、失败重启；服务自配对独立节点",
+  "publishedAt": "2027-01-01T03:30:37.418Z"
+}
