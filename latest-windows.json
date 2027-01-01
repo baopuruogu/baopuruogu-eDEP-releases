@@ -1,0 +1,14 @@
+{
+  "version": "1.0.77",
+  "file": "eDEP-workbench-windows-1.0.77.exe",
+  "bytes": 247369578,
+  "sha256": "8a86d88086e78a41f9cdfe9e4cac63bd850d61ed65671026e851a86bc019e36e",
+  "parts": [
+    "eDEP-workbench-windows-1.0.77.exe.part001",
+    "eDEP-workbench-windows-1.0.77.exe.part002",
+    "eDEP-workbench-windows-1.0.77.exe.part003"
+  ],
+  "branch": "deliverables/20270101",
+  "notes": "更新下载断点续传：失败/超时/重启后从断点继续，完成安装包复用，SHA-256 校验",
+  "publishedAt": "2027-01-01T06:57:49.512Z"
+}
