@@ -1,0 +1,14 @@
+{
+  "version": "1.0.74",
+  "file": "eDEP-workbench-windows-1.0.74.exe",
+  "bytes": 247145005,
+  "sha256": "26a7036fb983f61dbf0e5386e734374df136dbca186eb5b41eebe1cb3bd0d64d",
+  "parts": [
+    "eDEP-workbench-windows-1.0.74.exe.part001",
+    "eDEP-workbench-windows-1.0.74.exe.part002",
+    "eDEP-workbench-windows-1.0.74.exe.part003"
+  ],
+  "branch": "deliverables/20270101",
+  "notes": "计算节点后台宿主、WSS 唤醒、离线结果 outbox、GPU/NPU 资源画像与 Job fencing",
+  "publishedAt": "2027-01-01T02:35:28.736Z"
+}
