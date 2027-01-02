@@ -1,0 +1,14 @@
+{
+  "version": "1.0.86",
+  "file": "eDEP-workbench-windows-1.0.86.exe",
+  "bytes": 247384527,
+  "sha256": "fe15f0ce838809c5d1bfb2e68867fe796fe7f4c6d8eef1551e208c04829ab459",
+  "parts": [
+    "eDEP-workbench-windows-1.0.86.exe.part001",
+    "eDEP-workbench-windows-1.0.86.exe.part002",
+    "eDEP-workbench-windows-1.0.86.exe.part003"
+  ],
+  "branch": "deliverables/20270102",
+  "notes": "Windows 1.0.86：本机审计页支持导出诊断包（JSON，不含 Key/令牌/消息正文/文件原文）。",
+  "publishedAt": "2027-01-02T08:00:21.024Z"
+}
