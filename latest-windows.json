@@ -1,0 +1,14 @@
+{
+  "version": "1.0.91",
+  "file": "eDEP-workbench-windows-1.0.91.exe",
+  "bytes": 247398923,
+  "sha256": "f90cbe3dab46d44ce6038d3037b0c600f67c33390d727b605e0de4f3d39fbaa6",
+  "parts": [
+    "eDEP-workbench-windows-1.0.91.exe.part001",
+    "eDEP-workbench-windows-1.0.91.exe.part002",
+    "eDEP-workbench-windows-1.0.91.exe.part003"
+  ],
+  "branch": "deliverables/20270102",
+  "notes": "Windows 1.0.91: 启动预检直连失败后通过 Chromium net.fetch 走系统代理重试；证书错误改为交给网页证书提示，不再直接判离线。Windows 本机代理场景已实测。本包未签名。",
+  "publishedAt": "2027-01-02T12:13:19.924Z"
+}
