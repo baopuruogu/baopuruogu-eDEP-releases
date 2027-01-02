@@ -1,0 +1,62 @@
+name: windows-release
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Join and verify installer
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p release
+          FILE=$(node -p "require('./latest-windows.json').file")
+          VERSION=$(node -p "require('./latest-windows.json').version")
+          EXPECT=$(node -p "require('./latest-windows.json').sha256")
+          node -e "const m=require('./latest-windows.json'); for (const p of m.parts) console.log(p)" > release/parts.txt
+          mapfile -t PARTS < release/parts.txt
+          if [ "${#PARTS[@]}" -eq 0 ]; then echo "manifest has no parts"; exit 1; fi
+          for p in "${PARTS[@]}"; do
+            if [ ! -f "$p" ]; then echo "missing part $p"; exit 1; fi
+          done
+          cat "${PARTS[@]}" > "release/${FILE}"
+          ACTUAL=$(sha256sum "release/${FILE}" | awk '{print $1}')
+          echo "Windows ${VERSION}: expected ${EXPECT}, actual ${ACTUAL}"
+          [ "${ACTUAL}" = "${EXPECT}" ]
+
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          VERSION=$(node -p "require('./latest-windows.json').version")
+          FILE=$(node -p "require('./latest-windows.json').file")
+          SHA=$(node -p "require('./latest-windows.json').sha256")
+          NOTES=$(node -p "require('./latest-windows.json').notes || ''")
+          TAG="win-v${VERSION}"
+          cat > release/notes.txt <<EOF
+          Windows ${VERSION}
+
+          - SHA-256: ${SHA}
+          - ${NOTES}
+
+          单文件安装包；分卷仍保留在 deliverables 分支。
+          EOF
+          if gh release view "$TAG" --repo "${GITHUB_REPOSITORY}" >/dev/null 2>&1; then
+            gh release upload "$TAG" "release/${FILE}" --repo "${GITHUB_REPOSITORY}" --clobber
+          else
+            gh release create "$TAG" "release/${FILE}" --repo "${GITHUB_REPOSITORY}" --target "${GITHUB_SHA}" --title "eDEP Windows ${VERSION}" --notes-file release/notes.txt --latest
+          fi
