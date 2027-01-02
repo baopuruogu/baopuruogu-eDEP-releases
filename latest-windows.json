@@ -1,0 +1,14 @@
+{
+  "version": "1.0.82",
+  "file": "eDEP-workbench-windows-1.0.82.exe",
+  "bytes": 247378039,
+  "sha256": "60e8d303a0eeb75cb0ca027f87a04a5004ff4ddb255a3995e3e789b2b00954ef",
+  "parts": [
+    "eDEP-workbench-windows-1.0.82.exe.part001",
+    "eDEP-workbench-windows-1.0.82.exe.part002",
+    "eDEP-workbench-windows-1.0.82.exe.part003"
+  ],
+  "branch": "deliverables/20270102",
+  "notes": "Windows 1.0.82：计算服务安装/升级/卸载生命周期与权限边界修复；服务升级前后自动停启，卸载清理服务；服务模式只执行后台任务。",
+  "publishedAt": "2027-01-02T05:56:17.179Z"
+}
