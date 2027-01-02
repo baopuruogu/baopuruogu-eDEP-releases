@@ -1,0 +1,14 @@
+{
+  "version": "1.0.95",
+  "file": "eDEP-workbench-windows-1.0.95.exe",
+  "bytes": 247399990,
+  "sha256": "3ff2961531010e441897c54a56c58ae043e6bd678c951c14a2fc0c848fdfeb15",
+  "parts": [
+    "eDEP-workbench-windows-1.0.95.exe.part001",
+    "eDEP-workbench-windows-1.0.95.exe.part002",
+    "eDEP-workbench-windows-1.0.95.exe.part003"
+  ],
+  "branch": "deliverables/20270102",
+  "notes": "Windows 1.0.95: 服务安装/卸载事件 3000/3001 改用常驻事件源 eDEPLifecycle，服务卸载后卸载事件消息仍可读；服务运行期事件仍在 eDEPComputeService。已在 Windows 验证。本包未签名。",
+  "publishedAt": "2027-01-02T13:58:23.314Z"
+}
