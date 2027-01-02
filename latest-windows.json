@@ -1,0 +1,14 @@
+{
+  "version": "1.0.92",
+  "file": "eDEP-workbench-windows-1.0.92.exe",
+  "bytes": 247399968,
+  "sha256": "47de6e4f267c4957af571f9a1fdff8a7b6b7c311b152409dc2f62ece31f1b8b9",
+  "parts": [
+    "eDEP-workbench-windows-1.0.92.exe.part001",
+    "eDEP-workbench-windows-1.0.92.exe.part002",
+    "eDEP-workbench-windows-1.0.92.exe.part003"
+  ],
+  "branch": "deliverables/20270102",
+  "notes": "Windows 1.0.92: 服务器证书信任按域名+DER SHA-256 指纹持久化；重启后自动放行，证书变化重新询问；服务器菜单可清除。已在 Windows 用自签 HTTPS 服务验证。本包未签名。",
+  "publishedAt": "2027-01-02T12:40:18.953Z"
+}
