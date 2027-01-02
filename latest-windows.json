@@ -1,0 +1,14 @@
+{
+  "version": "1.0.93",
+  "file": "eDEP-workbench-windows-1.0.93.exe",
+  "bytes": 247400035,
+  "sha256": "8b22f138f37269b528228e3f127945c89ef02dcfd2ecdf626c5995110cfc2283",
+  "parts": [
+    "eDEP-workbench-windows-1.0.93.exe.part001",
+    "eDEP-workbench-windows-1.0.93.exe.part002",
+    "eDEP-workbench-windows-1.0.93.exe.part003"
+  ],
+  "branch": "deliverables/20270102",
+  "notes": "Windows 1.0.93: 应用卸载（非升级）时请求管理员权限并运行服务卸载脚本，取消运行中的 WMI 任务，移除两个服务、worker 文件与 Windows 事件源；升级路径跳过。已在 Windows 主机用运行中的模拟任务验证。本包未签名。",
+  "publishedAt": "2027-01-02T13:10:37.673Z"
+}
