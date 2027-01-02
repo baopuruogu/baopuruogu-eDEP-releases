@@ -1,0 +1,14 @@
+{
+  "version": "1.0.94",
+  "file": "eDEP-workbench-windows-1.0.94.exe",
+  "bytes": 247400198,
+  "sha256": "1ae9fee4ada27175ef48da7a5a85cb6e5dd75727e2ac3d96120053411872867b",
+  "parts": [
+    "eDEP-workbench-windows-1.0.94.exe.part001",
+    "eDEP-workbench-windows-1.0.94.exe.part002",
+    "eDEP-workbench-windows-1.0.94.exe.part003"
+  ],
+  "branch": "deliverables/20270102",
+  "notes": "Windows 1.0.94: 服务安装完成写事件 3000（版本、worker=LocalService），卸载移除事件源前写 3001；已验证 1.0.93→1.0.94 非提升升级不会触发 UAC 清理，模拟任务存活、服务恢复。本包未签名。",
+  "publishedAt": "2027-01-02T13:35:19.171Z"
+}
