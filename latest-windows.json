@@ -1,0 +1,14 @@
+{
+  "version": "1.0.89",
+  "file": "eDEP-workbench-windows-1.0.89.exe",
+  "bytes": 247397496,
+  "sha256": "511f4f82e46349bf6164f9a0ef41ae80c9afa036e75a5359308bac821cd52b43",
+  "parts": [
+    "eDEP-workbench-windows-1.0.89.exe.part001",
+    "eDEP-workbench-windows-1.0.89.exe.part002",
+    "eDEP-workbench-windows-1.0.89.exe.part003"
+  ],
+  "branch": "deliverables/20270102",
+  "notes": "Windows 1.0.89: 服务卸载/重装前通过 worker RPC 取消运行中的 WMI 任务，worker 不可用时按 job.json PID 兜底；修复 PowerShell 5.1 UTF-8 BOM 导致的注释吞行问题。本包未签名。",
+  "publishedAt": "2027-01-02T11:22:33.499Z"
+}
