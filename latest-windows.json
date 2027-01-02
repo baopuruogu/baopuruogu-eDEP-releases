@@ -1,0 +1,14 @@
+{
+  "version": "1.0.83",
+  "file": "eDEP-workbench-windows-1.0.83.exe",
+  "bytes": 247380238,
+  "sha256": "6fe3e40f36a61c1164ed8d5adc92ac9cec77c9000eb3bfbf8c6579160a10831b",
+  "parts": [
+    "eDEP-workbench-windows-1.0.83.exe.part001",
+    "eDEP-workbench-windows-1.0.83.exe.part002",
+    "eDEP-workbench-windows-1.0.83.exe.part003"
+  ],
+  "branch": "deliverables/20270102",
+  "notes": "Windows 1.0.83：后台任务支持 PTY/stdin 交互终端；自动更新助手修复服务/子进程停止与恢复；服务升级/卸载前停启与权限边界。",
+  "publishedAt": "2027-01-02T06:44:38.808Z"
+}
