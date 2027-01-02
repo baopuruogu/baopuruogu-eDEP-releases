@@ -1,0 +1,14 @@
+{
+  "version": "1.0.85",
+  "file": "eDEP-workbench-windows-1.0.85.exe",
+  "bytes": 247383285,
+  "sha256": "421081a646d13dc71dfab75b9eb4c03b28f371ab7412197b1700c116861bab00",
+  "parts": [
+    "eDEP-workbench-windows-1.0.85.exe.part001",
+    "eDEP-workbench-windows-1.0.85.exe.part002",
+    "eDEP-workbench-windows-1.0.85.exe.part003"
+  ],
+  "branch": "deliverables/20270102",
+  "notes": "Windows 1.0.85：任务 memoryMax/cpuQuota 通过 Job Object 实际生效；资源限制启动器修复为 detached cmd 启动；服务模式内存/CPU 限制真机验收。",
+  "publishedAt": "2027-01-02T07:16:31.407Z"
+}
