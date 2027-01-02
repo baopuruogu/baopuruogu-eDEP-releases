@@ -1,0 +1,14 @@
+{
+  "version": "1.0.88",
+  "file": "eDEP-workbench-windows-1.0.88.exe",
+  "bytes": 247396888,
+  "sha256": "476c782572f12bf9b6c685c51284b0a9740254042cc2fd813149ec88067a15bb",
+  "parts": [
+    "eDEP-workbench-windows-1.0.88.exe.part001",
+    "eDEP-workbench-windows-1.0.88.exe.part002",
+    "eDEP-workbench-windows-1.0.88.exe.part003"
+  ],
+  "branch": "deliverables/20270102",
+  "notes": "Windows 1.0.88: 低权限任务 worker 改用 WMI 创建任务进程，worker 服务重启不再杀任务；普通/PTY/Job Object 任务已验证。已有 1.0.86 及更早计算服务需重装一次服务以启用 worker。本包未签名。",
+  "publishedAt": "2027-01-02T10:40:39.069Z"
+}
