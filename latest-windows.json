@@ -1,0 +1,14 @@
+{
+  "version": "1.0.96",
+  "file": "eDEP-workbench-windows-1.0.96.exe",
+  "bytes": 247401461,
+  "sha256": "116f8ecc5b4172bf427778b254e6488237b5214271eb9b42b078ebced4d9a6ef",
+  "parts": [
+    "eDEP-workbench-windows-1.0.96.exe.part001",
+    "eDEP-workbench-windows-1.0.96.exe.part002",
+    "eDEP-workbench-windows-1.0.96.exe.part003"
+  ],
+  "branch": "deliverables/20270102",
+  "notes": "Windows 1.0.96: 支持导入自定义 CA 证书；证书权威链错误时按主机名、有效期和到已导入 CA 的签名链验证后自动放行；服务器菜单可导入/清除；修复 Electron Node 20.18 对 IP SAN 的 checkHost 行为。已在 Windows 验证。本包未签名。",
+  "publishedAt": "2027-01-02T14:55:39.299Z"
+}
