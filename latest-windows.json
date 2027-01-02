@@ -1,0 +1,14 @@
+{
+  "version": "1.0.78",
+  "file": "eDEP-workbench-windows-1.0.78.exe",
+  "bytes": 247376658,
+  "sha256": "0645f39eb7e23522a5c1dae56de1720fbe5529d5ed05f1c14348d78276a1f638",
+  "parts": [
+    "eDEP-workbench-windows-1.0.78.exe.part001",
+    "eDEP-workbench-windows-1.0.78.exe.part002",
+    "eDEP-workbench-windows-1.0.78.exe.part003"
+  ],
+  "branch": "deliverables/20270102",
+  "notes": "节点资源画像与本地 DSH 知识体系：自动扫描软硬件/接口/软件，写入本机知识库；含 Windows 计算服务与更新断点续传",
+  "publishedAt": "2027-01-02T02:58:56.484Z"
+}
